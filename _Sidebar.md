@@ -1,0 +1,1 @@
+Siehe auch https://github.com/phob/pillarsofeternity-german-patch/wiki
