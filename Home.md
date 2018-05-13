@@ -23,7 +23,7 @@ Items
 
 Enzyklopedie
 
-    <link=“glossary://GlossaryEntry_Action_LieAhull„>treiben unter Top und Takel</link>
+    <link="glossary://GlossaryEntry_Action_LieAhull">treiben unter Top und Takel</link>
 
 Icons
 
