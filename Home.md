@@ -4,7 +4,7 @@ Pillars 2 hat dazu gelernt, was Textauszeichnungen angeht.
 
     <i>Kursiv</i>
     <b>Fett</b>
-    <xg>??</xg> 
+    <g>Link auf Stichpunkte der Enzyklopedie, zu verwenden, wenn das Wort in gebeugter Form auftaucht, aber der Link funktionieren soll</g> 
 
     Wand aus vielen Farben – <#FF0000>Rot!</color>
     Wand aus vielen Farben – <#FB8000>Orange!</color>
