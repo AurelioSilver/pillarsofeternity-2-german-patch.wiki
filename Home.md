@@ -21,7 +21,7 @@ Items
 
     <link="gamedata://b863a8c3-ed3b-4787-8b3f-2bdea96c47a1">Machtschwung</link>
 
-Enzyklopedie
+Enzyklopädie
 
     <link="glossary://GlossaryEntry_Action_LieAhull">treiben unter Top und Takel</link>
 
