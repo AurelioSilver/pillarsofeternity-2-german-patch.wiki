@@ -1,4 +1,4 @@
-Welcome to the pillarsofeternity-2-german-patch wiki!
+#Welcome to the pillarsofeternity-2-german-patch wiki!
 
 Pillars 2 hat dazu gelernt, was Textauszeichnungen angeht.
 
