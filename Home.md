@@ -33,7 +33,7 @@ Tooltips
 
     <link="stringtooltip://cyclopedia/49">Lauerers</link>
 
-Gessinnung
+Gesinnung
 
     <link="neutralvalue://Vailian: Gebt mir den Seelenverschlinger!">„Derme o Engoliero me Espirs!“</link>
 
@@ -44,3 +44,39 @@ Kursiv + Weißer Text in Texten die normalerweise Grau sind. Z.B. das Log von sc
 Schachteln ist erlaubt
 
     <link="glossary://GlossaryEntry_Action_FireCannons"><sprite="Inline" name="action_fire" tint=1></link>
+
+# Hinweise zur Übersetzung
+
+## Übersetzung häufig vorkommender Eigennamen / Wort-Neuschöpfungen
+
+* Burn (damage) => Brand(schaden)
+* Corrode (damage) => Zersetzungs(schaden)
+* Crush (damage) => Wucht(schaden)
+* Freeze (damage) => Frost(schaden)
+* Pierce (damage) => Stich(schaden)
+* Raw (damage) => Direkt(schaden)
+* Shock (damage) => Schock(schaden)
+* Slash (damage) => Hieb(schaden)
+
+* animancer => Beseeler
+* kith => Gestandene
+* watcher => Wächter
+* will-o-wisp => [Irrlicht](http://de.wikipedia.org/wiki/Irrlicht)
+* niedergeschlagen => niedergestreckt
+
+## Herkunftsbezeichnungen
+* (Eir) Glanfath
+ * Glanfathaner
+ * glanfathanisch
+* Dyrwald
+ * Dyrwälder
+ * dyrwälderisch
+* Aedyr
+ * Aedyrer
+ * aedyrisch
+* Eothas
+ * Eothasier
+ * eothasisch
+* Readceras
+ * Readceraner
+ * readceranisch
