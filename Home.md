@@ -33,11 +33,11 @@ Tooltips
 
     <link="stringtooltip://cyclopedia/49">Lauerers</link>
 
-Gesinnung
+Sprachen
 
     <link="neutralvalue://Vailian: Gebt mir den Seelenverschlinger!">„Derme o Engoliero me Espirs!“</link>
 
-Kursiv + Weißer Text in Texten die normalerweise Grau sind. Z.B. das Log von scripted Interactions. In scripted Interactions selbst nur Kursiv
+Kursiv + Weißer Text in Texten die normalerweise Grau sind. Z.B. das Log von scripted Interactions. In scripted Interactions selbst nur Kursiv. Für die Visionen des Wächters.
 
     <ispeech>Ich wünsche mir etwas Besseres für ihn als dich.</ispeech>
 
