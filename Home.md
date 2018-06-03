@@ -58,7 +58,7 @@ Schachteln ist erlaubt
 * Shock (damage) => Schock(schaden)
 * Slash (damage) => Hieb(schaden)
 
-Inspirationen:
+## Inspirationen:
 * Quick - Schnell
 * Nimble - Flink
 * Swift - Schwungvoll
@@ -78,7 +78,7 @@ Inspirationen:
 * Acute - Scharfsinnig
 * Brilliant - Brillant
 
-
+## Diverses
 * animancer => Beseeler
 * kith => Gestandene
 * watcher => Wächter
