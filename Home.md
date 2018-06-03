@@ -58,6 +58,27 @@ Schachteln ist erlaubt
 * Shock (damage) => Schock(schaden)
 * Slash (damage) => Hieb(schaden)
 
+Inspirationen:
+* Quick - Schnell
+* Nimble - Flink
+* Swift - Schwungvoll
+* Insightful - Einsichtig
+* Aware - Aufmerksam
+* Strong - Stark
+* Tenacious - Hartnäckig
+* Intuitive - Intuitiv
+* Energized - Munter
+* Fit - Fit
+* Hardy - Zäh
+* Robust - Robust
+* Steadfast - Standhaft
+* Resolute - Resolut
+* Courageous - Mutig
+* Smart - Klug
+* Acute - Scharfsinnig
+* Brilliant - Brillant
+
+
 * animancer => Beseeler
 * kith => Gestandene
 * watcher => Wächter
