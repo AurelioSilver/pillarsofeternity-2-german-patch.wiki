@@ -101,3 +101,26 @@ Schachteln ist erlaubt
 * Readceras
  * Readceraner
  * readceranisch
+
+## Inspirationen und Wirkungen
+Für die automatische Einfärbung für https://www.nexusmods.com/pillarsofeternity2/mods/32 ist es nötig, dass nicht alzuviele verschiedene Wörter verwendet werden um das Gleiche auszudrücken. Folgendes ist der Block an RegEx der für die Deutschsprachigen Texte zur Anwendung kommt. Für die Meisten formen wurde generelle Großschreibung erzwungen, was orthographisch zwar falsch ist aber für die Sache der Einheitlichkeit vernachlässigt wird. Blenden und Erblinden hat eine interessant Eigenschaft im Deutschen, es ist zwar das gleiche Ergebnis, dass man nichts sieht, aber das eine kommt von zu viel, das andere von zu wenig Licht. Da die Zauber in PoE mit beidem arbeiten brauchen wir beide Formen.
+
+	// DE_patch
+	// Verfassung
+	"(Fit(te)?)", "(Zäh(e)?)", "(Robust(e)?)",
+	"([Ee]rkrank)(te|t|en)", "(\\b|Ge)(schwächt(e)?)", "(Entkräftet)(e|\\b)",
+	// Entschlossenheit
+	"(Standhaft(e)?)", "(Resolut(e)?)", "(Mutig(e)?)",
+	"(Geschockt)(e|\\b)", "(Verängstig)(te|t|en)", "([Ee]rschütter)(ter|t|n)",
+	// Gewandheit
+	"(Schnelle?n?)", "(Flink(e)?)", "(Schwungvoll(e)?)",
+	"(Humpeln)(\\b|d\\b|de)", "(Bewegungsunfähig)(e|\\b)", "(G?e?lähmt)(e|\\b)",
+	// Intellekt
+	"(Klug(e)?)", "(Scharfsinnig(e)?)", "(Brillant(e)?)",
+	"(Verwirrt)(e|\\b)", "(Bezaubert)(er|e|\\b)", "(Beherrscht)(e|\\b)",
+	// Macht
+	"(Stark(e)?)", "(Hartnäckig(e)?)", "(Munter(e)?)",
+	"(Taumeln)(de|d|\\b)", "([^(]Benommen)(e|heit|\\b)", "(Betäub)(en|te|t)",
+	// Wahrnehmung
+	"(Einsichtig(e)?)", "(Aufmerksam(e)?)", "(Intuitiv(e)?)",
+	"(Abgelenkt)(er|e|\\b)", "(Desorientiert)(e|\\b)", "(G?e?blende|[Ee]rblinde)(te|t|n[^d])",
