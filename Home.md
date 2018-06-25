@@ -4,7 +4,9 @@ Pillars 2 hat dazu gelernt, was Textauszeichnungen angeht.
 
     <i>Kursiv</i>
     <b>Fett</b>
-    <g>Link auf Stichpunkte der Enzyklopedie, zu verwenden, wenn das Wort in gebeugter Form auftaucht, aber der Link funktionieren soll</g> 
+    <g>Link auf Stichpunkte der Enzyklopedie, zu verwenden, wenn das Wort in gebeugter Form auftaucht, aber der Link funktionieren soll</g>
+    <xg>Verhindert, dass auf Stichpunkte der Enzyklopedie ein Link gesetzt wird. Z. B. Damit beim Wort Stark im Satz "Ich bin stark." nicht auf die Inspiration Stark verwiesen wird.</xg>
+
 
     Wand aus vielen Farben – <#FF0000>Rot!</color>
     Wand aus vielen Farben – <#FB8000>Orange!</color>
